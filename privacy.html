@@ -14,14 +14,14 @@
 <li><strong>What you type:</strong> a display name, if Facebook does not provide one.</li>
 <li><strong>Gameplay data:</strong> your duels (opponent, categories, the answers you give and how fast), scores, wins and losses, rockets/coins and daily-gift status. The answers you give in a round may be shown to another player as a "quick match" opponent round; your name and picture may appear on leaderboards.</li>
 <li><strong>Private identity token:</strong> a random secret stored in your Facebook player data. Our server stores only a one-way hash of it, to recognise you without a password.</li>
-<li><strong>Analytics and crash reports:</strong> gameplay events (for example game opened, duel started, question answered, ad shown), error reports, app version, browser/device type, language, approximate country and a random identifier, collected with PostHog.</li>
+<li><strong>Analytics and crash reports:</strong> gameplay events (for example game opened, duel started, question answered, ad shown), error reports, app version, browser/device type, language, approximate country and a random identifier, collected with GameAnalytics and Google Firebase (anonymous counters of wrong answers per question).</li>
 </ul>
 
 <h2>Services we use</h2>
 <ul>
 <li><strong>Meta (Facebook Instant Games, Messenger, Audience Network):</strong> runs the game, sends turn updates and invitations to your Messenger chat, and may show ads (interstitial and rewarded videos). Meta processes data under its own <a href="https://www.facebook.com/privacy/policy/">Data Policy</a>.</li>
 <li><strong>Google Firebase (Cloud Functions and Firestore):</strong> our game server and database that store the data listed above. See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
-<li><strong>PostHog:</strong> analytics and error tracking. See <a href="https://posthog.com/privacy">PostHog privacy</a>.</li>
+<li><strong>GameAnalytics:</strong> analytics and error tracking. See <a href="https://gameanalytics.com/privacy">GameAnalytics privacy</a>.</li>
 </ul>
 
 <h2>How information is used and shared</h2>
